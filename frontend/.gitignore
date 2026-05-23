@@ -1,0 +1,84 @@
+# =========================
+# Environment files
+# =========================
+.env
+.env.local
+.env.*.local
+
+backend/.env
+backend/.env.local
+backend/app/.env
+backend/app/.env.example
+
+frontend/.env
+frontend/.env.local
+
+# Keep example env files safe only if they do NOT contain real secrets
+# If you want to upload examples, use placeholders only.
+# Example:
+# OPENAI_API_KEY=
+# OPENAI_MODEL=gpt-4.1-mini
+
+
+# =========================
+# Python
+# =========================
+venv/
+backend/venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.python-version
+
+# Python cache/test files
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+
+# =========================
+# Node / React / Vite
+# =========================
+node_modules/
+frontend/node_modules/
+
+dist/
+frontend/dist/
+
+.vite/
+frontend/.vite/
+
+
+# =========================
+# Logs
+# =========================
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+
+# =========================
+# OS / Editor files
+# =========================
+.DS_Store
+Thumbs.db
+
+.vscode/*
+!.vscode/settings.json
+
+.idea/
+
+
+# =========================
+# Uploaded / generated files
+# =========================
+uploads/
+backend/uploads/
+generated/
+reports/
+*.pdf
