@@ -18,15 +18,15 @@ function AboutPage() {
   ];
 
   return (
-    <main className="mx-auto min-w-0 max-w-7xl px-4 py-10 sm:px-6 sm:py-16 lg:px-8">
+    <main className="mx-auto min-w-0 max-w-7xl px-4 py-8 sm:px-6 sm:py-16 lg:px-8">
       <section className="mb-10 max-w-4xl sm:mb-12">
-        <p className="mb-4 inline-flex rounded-full border border-teal-400/30 bg-teal-400/10 px-4 py-2 text-sm font-semibold text-teal-200">
+        <p className="mb-4 inline-flex rounded-full border border-teal-400/30 bg-teal-400/10 px-4 py-2 text-xs font-semibold text-teal-200 sm:text-sm">
           Portfolio Case Study
         </p>
         <h1 className="text-3xl font-black tracking-tight text-white sm:text-4xl lg:text-6xl">
           A full-stack AI assistant for smarter academic planning.
         </h1>
-        <p className="mt-5 text-base leading-8 text-slate-400 sm:text-lg">
+        <p className="mt-5 text-sm leading-7 text-slate-400 sm:text-lg sm:leading-8">
           AI Stress-Aware Schedule Assistant combines OCR, AI structuring, and
           rule-based workload checks to help students understand their schedules
           before they become overwhelming.
@@ -34,25 +34,25 @@ function AboutPage() {
       </section>
 
       <section className="grid gap-6 lg:grid-cols-2">
-        <article className="rounded-3xl border border-white/10 bg-white/[0.04] p-5 shadow-[0_0_80px_rgba(45,212,191,0.08)] backdrop-blur-xl sm:p-7">
+        <article className="min-w-0 rounded-2xl border border-white/10 bg-white/[0.04] p-5 shadow-[0_0_80px_rgba(45,212,191,0.08)] backdrop-blur-xl sm:rounded-3xl sm:p-7">
           <p className="text-xs font-semibold uppercase tracking-wider text-teal-300">
             What this project does
           </p>
-          <h2 className="mt-3 text-2xl font-bold text-white">
+          <h2 className="mt-3 text-xl font-bold text-white sm:text-2xl">
             Turns schedule images into structured insight.
           </h2>
-          <p className="mt-4 leading-7 text-slate-400">
+          <p className="mt-4 text-sm leading-7 text-slate-400 sm:text-base">
             Students upload an image of a class schedule. The backend extracts
             text, asks AI to organize it, then checks for workload risks like
             overloaded days, short breaks, early classes, and long blocks.
           </p>
         </article>
 
-        <article className="rounded-3xl border border-white/10 bg-white/[0.04] p-5 shadow-[0_0_80px_rgba(45,212,191,0.08)] backdrop-blur-xl sm:p-7">
+        <article className="min-w-0 rounded-2xl border border-white/10 bg-white/[0.04] p-5 shadow-[0_0_80px_rgba(45,212,191,0.08)] backdrop-blur-xl sm:rounded-3xl sm:p-7">
           <p className="text-xs font-semibold uppercase tracking-wider text-teal-300">
             AI workflow
           </p>
-          <h2 className="mt-3 text-2xl font-bold text-white">
+          <h2 className="mt-3 text-xl font-bold text-white sm:text-2xl">
             OCR, structuring, scoring, and explanation.
           </h2>
           <div className="mt-5 space-y-3">
@@ -65,7 +65,7 @@ function AboutPage() {
         </article>
       </section>
 
-      <section className="mt-6 rounded-3xl border border-white/10 bg-white/[0.04] p-5 backdrop-blur-xl sm:p-7">
+      <section className="mt-6 rounded-2xl border border-white/10 bg-white/[0.04] p-5 backdrop-blur-xl sm:rounded-3xl sm:p-7">
         <p className="text-xs font-semibold uppercase tracking-wider text-teal-300">
           Tech stack
         </p>
@@ -73,7 +73,7 @@ function AboutPage() {
           {techStack.map((item) => (
             <span
               key={item}
-              className="rounded-full border border-white/10 bg-slate-950/70 px-4 py-2 text-sm font-semibold text-slate-300"
+              className="rounded-full border border-white/10 bg-slate-950/70 px-3 py-2 text-xs font-semibold text-slate-300 sm:px-4 sm:text-sm"
             >
               {item}
             </span>
@@ -81,9 +81,9 @@ function AboutPage() {
         </div>
       </section>
 
-      <section className="mt-6 rounded-3xl border border-white/10 bg-white/[0.04] p-5 shadow-[0_0_80px_rgba(45,212,191,0.08)] backdrop-blur-xl sm:p-7">
+      <section className="mt-6 rounded-2xl border border-white/10 bg-white/[0.04] p-5 shadow-[0_0_80px_rgba(45,212,191,0.08)] backdrop-blur-xl sm:rounded-3xl sm:p-7">
         <div className="flex flex-col gap-5 lg:flex-row lg:items-center lg:justify-between">
-          <div>
+          <div className="min-w-0">
             <p className="text-xs font-semibold uppercase tracking-wider text-teal-300">
               Development Team
             </p>
@@ -104,24 +104,24 @@ function AboutPage() {
           {members.map((member, index) => (
             <article
               key={member}
-              className="rounded-2xl border border-white/10 bg-slate-950/60 p-5"
+              className="min-w-0 rounded-2xl border border-white/10 bg-slate-950/60 p-4 sm:p-5"
             >
               <div className="mb-4 inline-flex rounded-full border border-teal-400/30 bg-teal-400/10 px-3 py-1 text-xs font-bold text-teal-200">
                 Team Member {String(index + 1).padStart(2, "0")}
               </div>
-              <p className="font-semibold text-white">{member}</p>
+              <p className="break-words font-semibold text-white">{member}</p>
             </article>
           ))}
         </div>
       </section>
 
-      <section className="mt-6 rounded-3xl border border-white/10 bg-white/[0.04] p-5 backdrop-blur-xl sm:p-7">
+      <section className="mt-6 rounded-2xl border border-white/10 bg-white/[0.04] p-5 backdrop-blur-xl sm:rounded-3xl sm:p-7">
         <p className="text-xs font-semibold uppercase tracking-wider text-teal-300">
           Skills demonstrated
         </p>
         <div className="mt-5 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
           {skills.map((skill) => (
-            <div key={skill} className="rounded-2xl border border-white/10 bg-slate-950/60 p-5 text-sm font-semibold text-white">
+            <div key={skill} className="min-w-0 rounded-2xl border border-white/10 bg-slate-950/60 p-4 text-sm font-semibold text-white sm:p-5">
               {skill}
             </div>
           ))}

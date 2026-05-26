@@ -64,9 +64,9 @@ function AnalyzePage() {
   }
 
   return (
-    <main className="mx-auto min-w-0 max-w-7xl px-4 py-10 sm:px-6 sm:py-12 lg:px-8">
+    <main className="mx-auto min-w-0 max-w-7xl px-4 py-8 sm:px-6 sm:py-12 lg:px-8">
       <div className="mb-8 sm:mb-10">
-        <p className="mb-4 inline-flex rounded-full border border-teal-400/30 bg-teal-400/10 px-4 py-2 text-sm font-semibold text-teal-200">
+        <p className="mb-4 inline-flex rounded-full border border-teal-400/30 bg-teal-400/10 px-4 py-2 text-xs font-semibold text-teal-200 sm:text-sm">
           AI Schedule Dashboard
         </p>
 
@@ -74,7 +74,7 @@ function AnalyzePage() {
           Analyze Your Schedule
         </h1>
 
-        <p className="mt-4 max-w-2xl text-slate-400">
+        <p className="mt-4 max-w-2xl text-sm leading-7 text-slate-400 sm:text-base">
           Upload a clear image of your class schedule and the system will
           extract, structure, and score the workload.
         </p>
@@ -88,7 +88,7 @@ function AnalyzePage() {
           />
 
           {imagePreview && (
-            <div className="min-w-0 rounded-3xl border border-white/10 bg-white/[0.04] p-4 shadow-[0_0_80px_rgba(45,212,191,0.08)] backdrop-blur-xl sm:p-5">
+            <div className="min-w-0 rounded-2xl border border-white/10 bg-white/[0.04] p-4 shadow-[0_0_80px_rgba(45,212,191,0.08)] backdrop-blur-xl sm:rounded-3xl sm:p-5">
               <h2 className="mb-4 text-lg font-bold text-white">
                 Image Preview
               </h2>
@@ -96,7 +96,7 @@ function AnalyzePage() {
               <img
                 src={imagePreview}
                 alt="Uploaded schedule preview"
-                className="max-h-[70vh] w-full rounded-2xl border border-white/10 object-contain"
+                className="max-h-[60vh] w-full rounded-2xl border border-white/10 object-contain sm:max-h-[70vh]"
               />
             </div>
           )}
@@ -117,7 +117,7 @@ function AnalyzePage() {
         </div>
 
         <div className="min-w-0 space-y-6">
-          <div className="rounded-3xl border border-white/10 bg-white/[0.04] p-4 shadow-[0_0_80px_rgba(45,212,191,0.08)] backdrop-blur-xl sm:p-6">
+          <div className="rounded-2xl border border-white/10 bg-white/[0.04] p-4 shadow-[0_0_80px_rgba(45,212,191,0.08)] backdrop-blur-xl sm:rounded-3xl sm:p-6">
             <p className="text-xs font-semibold uppercase tracking-wider text-teal-300">
               Rule Engine
             </p>
@@ -139,7 +139,7 @@ function AnalyzePage() {
             {statusCards.map((card) => (
               <div
                 key={card.label}
-                className="rounded-2xl border border-white/10 bg-slate-950/70 p-5"
+                className="rounded-2xl border border-white/10 bg-slate-950/70 p-4 sm:p-5"
               >
                 <p className="text-sm font-black text-teal-300">{card.label}</p>
                 <p className="mt-2 text-sm text-slate-400">{card.value}</p>
@@ -151,13 +151,13 @@ function AnalyzePage() {
 
       {result && (
         <section className="mt-10 min-w-0 space-y-6 sm:mt-12">
-          <div className="rounded-3xl border border-white/10 bg-white/[0.04] p-4 shadow-[0_0_80px_rgba(45,212,191,0.08)] backdrop-blur-xl sm:p-6">
+          <div className="rounded-2xl border border-white/10 bg-white/[0.04] p-4 shadow-[0_0_80px_rgba(45,212,191,0.08)] backdrop-blur-xl sm:rounded-3xl sm:p-6">
             <div className="flex min-w-0 flex-col gap-4 md:flex-row md:items-center md:justify-between">
               <div className="min-w-0">
                 <p className="text-xs font-semibold uppercase tracking-wider text-teal-300">
                   Report Ready
                 </p>
-                <h2 className="mt-2 text-xl font-bold text-white">
+                <h2 className="mt-2 text-lg font-bold text-white sm:text-xl">
                   Export the complete AI schedule analysis.
                 </h2>
                 <p className="mt-2 text-sm text-slate-400">
@@ -181,15 +181,15 @@ function AnalyzePage() {
 
           <AIExplanationCard explanation={result.ai_explanation} />
 
-          <div className="min-w-0 rounded-3xl border border-white/10 bg-white/[0.04] p-4 shadow-[0_0_80px_rgba(45,212,191,0.08)] backdrop-blur-xl sm:p-6">
+          <div className="min-w-0 rounded-2xl border border-white/10 bg-white/[0.04] p-4 shadow-[0_0_80px_rgba(45,212,191,0.08)] backdrop-blur-xl sm:rounded-3xl sm:p-6">
             <p className="text-xs font-semibold uppercase tracking-wider text-teal-300">
               OCR Source
             </p>
-            <h2 className="mt-2 text-xl font-bold text-white">
+            <h2 className="mt-2 text-lg font-bold text-white sm:text-xl">
               Raw OCR Text
             </h2>
 
-            <pre className="mt-5 max-h-96 overflow-auto whitespace-pre-wrap break-words rounded-2xl border border-white/10 bg-slate-950/80 p-4 text-sm leading-7 text-slate-300 sm:p-5">
+            <pre className="mt-5 max-h-80 overflow-auto whitespace-pre-wrap break-words rounded-2xl border border-white/10 bg-slate-950/80 p-4 text-xs leading-6 text-slate-300 sm:max-h-96 sm:p-5 sm:text-sm sm:leading-7">
               {result.raw_text}
             </pre>
           </div>
